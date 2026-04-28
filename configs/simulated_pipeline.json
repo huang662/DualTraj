@@ -1,0 +1,29 @@
+{
+  "input": {
+    "type": "simulated",
+    "simulated": {
+      "n_cells": 300,
+      "reverse_fraction": 0.4,
+      "random_state": 42
+    }
+  },
+  "analysis": {
+    "condition1": "pre",
+    "condition2": "post",
+    "latent_components": 8,
+    "graph_threshold": 0.06,
+    "n_neighbors": 15,
+    "n_permutations": 200,
+    "transition_weights": {
+      "rna": 0.5,
+      "atac": 0.5
+    },
+    "forward_path": ["Activated", "Exhausted"],
+    "reverse_path": ["Exhausted", "Activated"]
+  },
+  "output": {
+    "directory": "outputs/simulated_pipeline",
+    "save_plots": true
+  }
+}
+

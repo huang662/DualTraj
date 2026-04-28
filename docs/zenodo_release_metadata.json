@@ -1,0 +1,29 @@
+{
+  "title": "DualTraj: a multimodal framework for bidirectional cell-state transition inference",
+  "upload_type": "software",
+  "publication_type": "other",
+  "description": "DualTraj manuscript companion software release with reproducible pipelines, public-cohort tutorials, and supplementary benchmark assets.",
+  "creators": [
+    {
+      "name": "DualTraj Consortium",
+      "affiliation": "To be finalized before submission"
+    }
+  ],
+  "keywords": [
+    "single-cell",
+    "trajectory inference",
+    "immunotherapy",
+    "multimodal",
+    "RNA-seq",
+    "ATAC-seq"
+  ],
+  "notes": "Replace placeholder repository URL, affiliation metadata, and release version before depositing in Zenodo.",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/huang662/DualTraj",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "version": "0.2.0"
+}

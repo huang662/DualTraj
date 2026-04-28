@@ -1,0 +1,37 @@
+{
+  "input": {
+    "type": "csv",
+    "rna_path": "data/GSE120575/GSE120575_tpm_placeholder.csv",
+    "metadata_path": "data/GSE120575/GSE120575_cell_metadata.csv.gz"
+  },
+  "analysis": {
+    "condition1": "pre",
+    "condition2": "post",
+    "latent_components": 15,
+    "graph_threshold": 0.05,
+    "n_neighbors": 20,
+    "n_permutations": 1000,
+    "transition_weights": {
+      "rna": 1.0
+    },
+    "forward_path": ["Activated", "Exhausted"],
+    "reverse_path": ["Exhausted", "Activated"]
+  },
+  "markers": {
+    "Activated": ["IFNG", "TNF", "GZMB", "PRF1", "CD69"],
+    "Exhausted": ["PDCD1", "HAVCR2", "LAG3", "TIGIT", "TOX"],
+    "Memory": ["TCF7", "IL7R", "CCR7", "SELL"],
+    "Intermediate": ["GZMK", "CXCR3", "HLA-DRA"]
+  },
+  "programs": {
+    "Activated": ["IFNG", "TNF", "GZMB", "PRF1", "NKG7"],
+    "Exhausted": ["PDCD1", "HAVCR2", "LAG3", "TIGIT", "TOX", "CXCL13"],
+    "Memory": ["TCF7", "IL7R", "CCR7", "LTB"],
+    "Intermediate": ["CXCR3", "HLA-DRA", "STAT1"]
+  },
+  "output": {
+    "directory": "outputs/gse120575",
+    "save_plots": true,
+    "save_baselines": true
+  }
+}

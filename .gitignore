@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Local data and generated outputs
+data/
+external_sources/
+outputs/
+补充表格/
+
+# Manuscript and figure assets are kept local and are not part of the public code release
+manuscript/
+
+# IDE / OS
+.DS_Store
+Thumbs.db

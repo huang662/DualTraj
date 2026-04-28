@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "DualTraj"
+message: "If you use this software, please cite the manuscript draft and the software release."
+type: software
+authors:
+  - family-names: "DualTraj Consortium"
+    given-names: "Placeholder"
+repository-code: "https://github.com/huang662/DualTraj"
+abstract: "DualTraj is a Python framework for bidirectional condition-differential trajectory inference from single-cell data."
+keywords:
+  - single-cell
+  - trajectory inference
+  - immunotherapy
+  - multimodal
+  - T cell exhaustion
+license: "MIT"
+version: "0.2.0"
+date-released: "2026-04-29"
